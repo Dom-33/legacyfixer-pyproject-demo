@@ -10,3 +10,5 @@ Expected behavior:
 - no pull request is created
 - the scan completes without crashing
 - the result explains that no supported requirements.txt manifest was found
+
+LegacyFixer unsupported-manifest trigger.
